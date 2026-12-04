@@ -8,9 +8,10 @@ For $`m`$ ports, local dimension $`d=2^n`$, known visibility $`\theta\gt 0`$ and
 | --- | --- |
 | Joint readout across ports and shots | $`\Theta(\theta^{-2}\log(m/\delta))`$ |
 | Separable measurements over individual port-shot specimens | $`\Theta(d\,\theta^{-2}\log(m/\delta))`$ |
-| Port-local processing with temporal quantum memory and classical communication | $`\Theta(d\log(m/\delta))`$ at fixed positive $`\theta`$ |
+| [One-way classical communication](science/one-way.md) across a fixed balanced cut, with joint coherent processing within each side | $`\Theta(d\,\theta^{-2}\log(m/\delta))`$ |
+| Port-local processing with temporal quantum memory and two-way classical communication | $`\Theta(d\log(m/\delta))`$ at fixed positive $`\theta`$ |
 
-Thus at fixed visibility, the shot penalty for port-local processing is exponential in the number of qubits per port. The joint receiver buffers complete shots, tests each candidate link with a reversible threshold of SWAP signs, and reads only the threshold bit for that link. Its gate count and storage are explicit. It is an advantage in shots and emitted specimens. Wall-clock costs depend on the available memory, gates and routing.
+At fixed visibility, the shot penalty for port-local processing is exponential in the number of qubits per port. Across a fixed balanced cut, coherent storage and joint processing on each side also leave the full weak-visibility penalty in place when classical messages go only one way. The optimum weak-visibility order with two-way port-local communication remains open. The joint receiver buffers complete shots, tests each candidate link with a reversible threshold of SWAP signs, and reads only the threshold bit for that link. Its gate count and storage are explicit. It is an advantage in shots and emitted specimens. Wall-clock costs depend on the available memory, gates and routing.
 
 ## Read the result
 
@@ -19,6 +20,7 @@ Thus at fixed visibility, the shot penalty for port-local processing is exponent
 | Which states are supplied and what counts as learning the wiring? | [Snapshot model](science/model.md) |
 | How can the receiver test links that share a port? | [Threshold receiver and resource accounting](science/receiver.md) |
 | Why can local quantum memory fail to close the gap? | [Exact-recovery lower bounds](science/bounds.md) |
+| What changes when a receiver sends classical data only one way? | [One-way recovery law and its proof](science/one-way.md) |
 | What can a source or receiver engineer infer from it? | [Interpretation](science/interpretation.md) |
 | How does this relate to quantum clustering and network inference? | [Related work](references/RELATED_WORK.md) |
 
@@ -28,6 +30,7 @@ Run the deterministic finite checks from this directory:
 
 ```bash
 python3 verification/check_pairing.py
+python3 verification/check_one_way.py
 ```
 
 [Verification notes](verification/README.md) describe the checks and their scope.

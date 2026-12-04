@@ -6,11 +6,12 @@ This repository studies finite-shot exact recovery of a fixed but unknown matchi
 - science/model.md: physical experiment, visibility, access models and exact readout probabilities.
 - science/receiver.md: buffered threshold-SWAP measurement, ordinary collision estimator, and no-inter-shot-buffer round-robin alternative.
 - science/bounds.md: joint and specimen-separable shot converses, confidence dependence, and a fixed-cut partial-transpose bound for port-local temporal storage.
+- science/one-way.md: conditional depolarizing reduction, exact forward and reverse divergence costs, and the sharp one-way shot law on a balanced cut.
 - science/interpretation.md: measurement resources, visibility limits, preparation assumptions and graph extension.
 - references/RELATED_WORK.md: inherited primitives and model-level comparisons.
-- verification/README.md and verification/check_pairing.py: deterministic finite checks.
+- verification/README.md, verification/check_pairing.py, and verification/check_one_way.py: deterministic finite checks.
 - learning/TUTORIAL.md: four-port route into the result.
 - learning/WATROUS_BRIDGE.md: educational anchor and the steps from its theorems to the model.
 - learning/MILESTONES.md: 30 project-specific learning milestones.
 
-Essential scope: the exponential factor is in specimen and shot complexity at matched visibility and fixed failure target. The strong local model allows coherent storage across time at each port. Its weak-visibility exponent is unresolved. The joint receiver's buffering and gate costs are charged separately.
+Essential scope: the exponential factor is in specimen and shot complexity at matched visibility and fixed failure target. The one-way model permits coherent joint processing within each side of a balanced cut and gives the full weak-visibility dependence. The two-way port-local model allows coherent storage across time at each port and retains a gap in the weak-visibility exponent. The joint receiver's buffering and gate costs are charged separately.
