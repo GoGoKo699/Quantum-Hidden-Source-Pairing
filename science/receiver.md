@@ -80,6 +80,6 @@ The half-gap is at least $`\theta/(6d)`$. The Bernoulli variance for either edge
 T\ge 180d\theta^{-2}\log\frac{K}{\delta}.
 ```
 
-The basis can be the computational basis, so this receiver needs single-qubit measurements, an agreement on basis convention, and classical comparison and counting. It has no temporal quantum storage and uses $`mT`$ native specimens. The [converse](bounds.md) compares the shot count to arbitrary specimen-separable measurements and, at fixed positive visibility, to the broader class with coherent time storage separately at each port.
+The basis can be the computational basis, so this receiver needs single-qubit measurements, an agreement on basis convention, and classical comparison and counting. It has no temporal quantum storage and uses $`mT`$ native specimens. The receiver also works with one-way communication across any fixed balanced cut. The sending side transmits its basis records, and the receiving side computes every candidate statistic from the two lists. The [one-way converse](one-way.md) matches the shot order even when each side can jointly process every register it holds. The [other converses](bounds.md) cover specimen-separable measurements and the fixed-positive-visibility law with two-way port-local communication.
 
 The [verification checks](../verification/README.md) evaluate the measurement probabilities and state updates on small instances with exact arithmetic.

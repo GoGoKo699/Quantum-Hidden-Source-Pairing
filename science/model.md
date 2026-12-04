@@ -20,15 +20,16 @@ The learner receives only the native registers, their port labels, and shot boun
 
 ## Success and measurement access
 
-A run succeeds only when its classical output is the entire true perfect matching. Require success at least $`1-\delta`$ for every matching, with $`0\lt \delta\le1/4`$. One shot supplies one register at each port, so $`T`$ shots use $`mT`$ physical specimens under every access model. The same shot and visibility conventions apply to these three classes.
+A run succeeds only when its classical output is the entire true perfect matching. Require success at least $`1-\delta`$ for every matching, with $`0\lt \delta\le1/4`$. One shot supplies one register at each port, so $`T`$ shots use $`mT`$ physical specimens under every access model. The same shot and visibility conventions apply to each class.
 
 | Measurement class | Allowed quantum processing |
 | --- | --- |
 | Joint | Arbitrary processing of the registers from all ports and shots. |
-| Port-local | Arbitrary coherent processing within each port's full time sequence, local ancillas, and classical communication among ports. No inter-port quantum channel or supplied shared entanglement. |
+| One-way across a balanced cut | Fix two equally sized sides and a sender before seeing the specimens. Allow arbitrary joint processing of all port streams within each side. Only the sender can transmit classical data across the cut. The recipient returns the matching. Shared classical randomness and local ancillas are allowed. |
+| Port-local | Arbitrary coherent processing within each port's full time sequence, local ancillas, and classical communication among ports. Classical messages can go both ways. No inter-port quantum channel or supplied shared entanglement. |
 | Specimen-separable | POVM effects separable over all individual port-shot registers. This includes adaptive destructive individual-specimen measurements and can be broader than their physical implementation. |
 
-Port-local experiments need not be specimen-separable because a port may entangle its own time registers. A separate converse covers even POVMs whose effects are positive under partial transpose across the fixed cut used in the proof.
+Port-local experiments need not be specimen-separable because a port may entangle its own time registers. In the one-way class there is no quantum communication or supplied entanglement across the cut. The [one-way lower bound](one-way.md) uses matchings that cross the cut, including when the decoder is told this promise. Its attaining basis receiver works for every matching. A separate converse covers even POVMs whose effects are positive under partial transpose across the fixed cut used in the proof.
 
 ## Match and non-match readouts
 
@@ -45,4 +46,5 @@ For the first row, the symmetric subspace has dimension $`d(d+1)/2`$ and contain
 
 - [Receiver and implementation costs](receiver.md) explains how to examine overlapping possible links with one buffered batch.
 - [Shot lower bounds](bounds.md) proves the joint and separable scaling and the stronger fixed-visibility port-local converse.
+- [One-way recovery](one-way.md) proves the sharp visibility-dependent law across a balanced cut with quantum storage within each side.
 - [Interpretation](interpretation.md) identifies the resource behind the separation and the limits of the model.

@@ -2,7 +2,7 @@
 
 The [source model](model.md) supplies $`T`$ independent snapshots of an unknown perfect matching $`M`$ on $`m\ge4`$ labeled ports, where $`m`$ is even. Each port has dimension $`d\ge2`$. The states on true pairs are independent within a snapshot and have common known visibility $`0\lt \theta\le1`$. The decoder must output the entire matching with failure probability at most $`0\lt \delta\le1/4`$ for every $`M`$.
 
-There are three measurement models. A joint decoder can measure all registers together. A port-local decoder can retain and process all $`T`$ specimens at each port and exchange classical messages. A specimen-separable measurement has effects separable over the $`mT`$ individual registers, a condition that includes adaptive procedures that measure and discard the specimens one at a time. The port-local decoder can couple shots at a single port, which can produce measurement effects entangled across its local time registers.
+The lower bounds developed here address joint, specimen-separable and port-local readout. A separate [one-way theorem](one-way.md) allows joint processing on each side of a balanced cut while limiting cross-cut communication to one classical direction. A joint decoder can measure all registers together. A port-local decoder can retain and process all $`T`$ specimens at each port and exchange classical messages. A specimen-separable measurement has effects separable over the $`mT`$ individual registers, a condition that includes adaptive procedures that measure and discard the specimens one at a time. The port-local decoder can couple shots at a single port, which can produce measurement effects entangled across its local time registers.
 
 Let $`L=\log(m/\delta)`$. The lower bounds below combine with the [joint and local receivers](receiver.md) to give the following shot budgets, with uniform constants.
 
@@ -10,7 +10,8 @@ Let $`L=\log(m/\delta)`$. The lower bounds below combine with the [joint and loc
 | --- | --- | --- |
 | Joint | $`\Omega(\theta^{-2}L)`$ | $`O(\theta^{-2}L)`$ |
 | Specimen-separable effects | $`\Omega(d\theta^{-2}L)`$ | $`O(d\theta^{-2}L)`$ |
-| Port-local operations and classical communication | $`\Omega(\max\{\theta^{-2},d/\theta\}\,L)`$ | $`O(d\theta^{-2}L)`$ |
+| [One-way classical communication across a balanced cut](one-way.md) | $`\Omega(d\theta^{-2}L)`$ | $`O(d\theta^{-2}L)`$ |
+| Port-local operations and two-way classical communication | $`\Omega(\max\{\theta^{-2},d/\theta\}\,L)`$ | $`O(d\theta^{-2}L)`$ |
 
 At fixed positive visibility the last row is $`\Theta(dL)`$. Its dimension factor holds with arbitrary local temporal quantum memory. For visibility tending to zero, that row leaves a gap between the sufficient and necessary budgets.
 
@@ -118,4 +119,4 @@ T\ge
 =\Omega\!\left(\frac{d}{\theta}\log(m/\delta)\right).
 ```
 
-The scaling uses $`\epsilon\le1/3`$, $`\delta\le1/4`$, and $`K\ge m/6`$ for the allowed even values of $`m`$. Combining with the unrestricted joint lower bound yields the necessary budget in the port-local row. At fixed positive visibility the common-basis receiver matches this order. The weak-visibility gap concerns the ability to couple shots locally, a resource absent from the sharper specimen-separable proof.
+The scaling uses $`\epsilon\le1/3`$, $`\delta\le1/4`$, and $`K\ge m/6`$ for the allowed even values of $`m`$. Combining with the unrestricted joint lower bound yields the necessary budget in the port-local row. At fixed positive visibility the common-basis receiver matches this order. The weak-visibility gap remains for interactive port-local processing. The [one-way converse](one-way.md) shows that coherent processing across shots, with even joint quantum processing on each side of the hard cut, cannot improve the shot order without classical communication in both directions across that cut.

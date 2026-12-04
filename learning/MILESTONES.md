@@ -1,6 +1,6 @@
 # Project understanding map
 
-The first 12 milestones build the problem from a single register to an exact wiring-recovery task. The next 18 develop the exchange and common-basis receivers, then build the three lower bounds and their resource interpretation. Each milestone identifies a concept and its place in the proof. Use the [Watrous bridge](WATROUS_BRIDGE.md) for targeted readings and the [worked tutorial](TUTORIAL.md) to follow one experiment.
+The first 12 milestones build the problem from a single register to an exact wiring-recovery task. The next 18 develop the exchange and common-basis receivers, then build the lower bounds and their resource interpretation. Each milestone identifies a concept and its place in the proof. Use the [Watrous bridge](WATROUS_BRIDGE.md) for targeted readings and the [worked tutorial](TUTORIAL.md) to follow one experiment.
 
 | Range | What comes together |
 |---|---|
@@ -8,7 +8,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 | [M08](#m08-effects-and-state-updates)–[M12](#m12-the-complete-recovery-problem) | Measurement, local processing restrictions, and whole-wiring recovery |
 | [M13](#m13-two-outcomes-of-an-exchange-test)–[M19](#m19-shot-costs-and-circuit-costs) | Exchange and collision statistics, coherent reuse of shots, and circuit costs |
 | [M20](#m20-a-global-reference-for-information)–[M25](#m25-exact-recovery-with-separable-effects) | Information lower bounds for unrestricted and specimen-separable receivers |
-| [M26](#m26-a-common-cut-for-hidden-quartet-bits)–[M30](#m30-the-full-source-to-receiver-argument) | The stronger port-local converse, visibility scope, and the full comparison |
+| [M26](#m26-a-common-cut-for-hidden-quartet-bits)–[M30](#m30-the-full-source-to-receiver-argument) | The two-way port-local converse, the one-way shot law, and the full comparison |
 
 ## Phase I · Background and preliminaries
 
@@ -108,11 +108,11 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Canonical sources.** [Watrous bridge](WATROUS_BRIDGE.md) · [Receiver](../science/receiver.md).
 
-### M09 Three receiver access classes
+### M09 Receiver access classes
 
 **Central question.** Where is a joint operation permitted?
 
-**Understanding target.** Distinguish unrestricted processing, effects separable over individual specimens, and port-local processing with quantum memory across shots. Identify their different information and interaction resources.
+**Understanding target.** Distinguish unrestricted processing, effects separable over individual specimens, and port-local processing with quantum memory and two-way classical communication. For one-way access across a balanced cut, specify both the added joint processing within each side and the restriction on messages.
 
 **Prerequisites.** [M06](#m06-a-shot-and-its-repetitions), [M08](#m08-effects-and-state-updates).
 
@@ -126,7 +126,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Understanding target.** Define a cut that assigns whole port streams to its sides. Explain why port-local classical communication yields effects whose partial transposes are positive on that cut.
 
-**Prerequisites.** [M08](#m08-effects-and-state-updates), [M09](#m09-three-receiver-access-classes).
+**Prerequisites.** [M08](#m08-effects-and-state-updates), [M09](#m09-receiver-access-classes).
 
 **Conceptual connection.** This turns a physically defined receiver restriction into an algebraic condition on its full transcript.
 
@@ -150,7 +150,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Understanding target.** State the unknown matching, the supplied port and shot labels, the visibility promise, and the requirement to recover every edge with failure at most the specified allowance.
 
-**Prerequisites.** [M06](#m06-a-shot-and-its-repetitions), [M07](#m07-single-port-and-two-port-marginals), [M09](#m09-three-receiver-access-classes), [M10](#m10-partial-transpose-and-a-fixed-cut), [M11](#m11-statistical-distinguishability).
+**Prerequisites.** [M06](#m06-a-shot-and-its-repetitions), [M07](#m07-single-port-and-two-port-marginals), [M09](#m09-receiver-access-classes), [M10](#m10-partial-transpose-and-a-fixed-cut), [M11](#m11-statistical-distinguishability).
 
 **Conceptual connection.** This combines the source and access assumptions into a single minimax question.
 
@@ -176,7 +176,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Understanding target.** Measure each register in the same basis, then compute an equality indicator for each candidate link. Compare its null probability with the true-link probability.
 
-**Prerequisites.** [M07](#m07-single-port-and-two-port-marginals), [M09](#m09-three-receiver-access-classes), [M12](#m12-the-complete-recovery-problem).
+**Prerequisites.** [M07](#m07-single-port-and-two-port-marginals), [M09](#m09-receiver-access-classes), [M12](#m12-the-complete-recovery-problem).
 
 **Conceptual connection.** All candidate statistics are obtained from classical outputs. Their useful events become rare as the dimension increases.
 
@@ -236,7 +236,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Understanding target.** Account for the specimens in a shot, the buffered registers, the pairwise exchange gates, and the classical comparison work. Distinguish shot count from elapsed time.
 
-**Prerequisites.** [M09](#m09-three-receiver-access-classes), [M16](#m16-reversible-counting), [M17](#m17-one-buffered-batch-for-all-edges), [M18](#m18-a-complete-four-port-run).
+**Prerequisites.** [M09](#m09-receiver-access-classes), [M16](#m16-reversible-counting), [M17](#m17-one-buffered-batch-for-all-edges), [M18](#m18-a-complete-four-port-run).
 
 **Conceptual connection.** The result compares matched data access. Gate connectivity and local memory determine different implementation costs.
 
@@ -284,7 +284,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Understanding target.** Refine a separable measurement into product effects. Express its outcome likelihood against the mixed reference in terms of normalized local effect overlaps.
 
-**Prerequisites.** [M08](#m08-effects-and-state-updates), [M09](#m09-three-receiver-access-classes), [M14](#m14-the-common-basis-comparison), [M20](#m20-a-global-reference-for-information).
+**Prerequisites.** [M08](#m08-effects-and-state-updates), [M09](#m09-receiver-access-classes), [M14](#m14-the-common-basis-comparison), [M20](#m20-a-global-reference-for-information).
 
 **Conceptual connection.** This likelihood representation lets the converse cover more than the fixed-basis receiver.
 
@@ -322,7 +322,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Prerequisites.** [M10](#m10-partial-transpose-and-a-fixed-cut), [M12](#m12-the-complete-recovery-problem), [M18](#m18-a-complete-four-port-run).
 
-**Conceptual connection.** A fixed cut lets one transform all candidate states and one receiver’s effects consistently.
+**Conceptual connection.** A fixed cut lets one transpose all candidate states and one receiver’s effects consistently. It also defines who sends first in the one-way model, where every cross-cut matching gives the same sender marginal.
 
 **Canonical sources.** [Shot lower bounds](../science/bounds.md).
 
@@ -352,15 +352,15 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 ### M29 Scope of the weak visibility bounds
 
-**Central question.** Which dimension and visibility claims follow for each receiver?
+**Central question.** Why can coherent processing on either side of a cut leave the one-way shot order unchanged?
 
-**Understanding target.** State the matching visibility-dependent rates for unrestricted and specimen-separable measurements and the remaining interval for temporal port-local processing.
+**Understanding target.** Normalize the first POVM effect and derive the tensor-product depolarizing output on the second side. Match the forward and reverse relative entropies to the collision law. Identify the role of each direction in the unknown-matching proof.
 
 **Prerequisites.** [M19](#m19-shot-costs-and-circuit-costs), [M25](#m25-exact-recovery-with-separable-effects), [M28](#m28-unrevealed-wiring-bits).
 
-**Conceptual connection.** This keeps the unresolved dependence at weak signal from changing the fixed-positive-visibility result.
+**Conceptual connection.** The sharp one-way law applies throughout the visibility range. The two-way port-local law is sharp at fixed positive visibility and its weak-visibility dependence remains open.
 
-**Canonical sources.** [Scientific model](../science/model.md) · [Interpretation](../science/interpretation.md) · [Shot lower bounds](../science/bounds.md).
+**Canonical sources.** [One-way proof](../science/one-way.md) · [Interpretation](../science/interpretation.md) · [Shot lower bounds](../science/bounds.md).
 
 ### M30 The full source to receiver argument
 

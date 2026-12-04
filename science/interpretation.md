@@ -8,7 +8,9 @@ The separation holds on the same emitted specimens. The receiver learns a classi
 
 The full port-local lower bound allows temporal processing of every specimen received at a given port. The proof does not reduce that model to independent measurements. On the hard quartet family, classical communication still leaves ambiguous quartet assignments until enough correlation survives the partial-transpose bound. At fixed positive visibility this gives a sharp penalty proportional to the local dimension.
 
-As visibility varies, the joint and specimen-separable scales remain sharp. The port-local lower and upper visibility dependences differ. Independent common-basis collisions attain the upper bound, and their optimality for the strongest port-local model remains open. Measurements that are positive under partial transpose across a cut include all local protocols across that cut and can be more permissive than actual local protocols.
+With one-way communication across a fixed balanced cut, the same dimension penalty persists at every visibility even if each side jointly processes all of its port streams. The first side's record has the same law for every cross-cut matching. The other side sees the first POVM effect through a product depolarizing channel. Its divergence from the maximally mixed reference is at most the divergence attained by common-basis collisions, in either direction. This bounds the information available for recovering the matching and the evidence required to make an error rare. [One-way proof](one-way.md)
+
+Independent common-basis collisions still attain the upper bound for two-way port-local processing. The optimum dependence on weak visibility in that model remains open. Measurements that are positive under partial transpose across a cut include all local protocols across that cut and can be more permissive than actual local protocols.
 
 ## Receiver choices
 
