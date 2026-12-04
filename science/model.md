@@ -20,7 +20,7 @@ The learner receives only the native registers, their port labels, and shot boun
 
 ## Success and measurement access
 
-A run succeeds only when its classical output is the entire true perfect matching. Require success at least $`1-\delta`$ for every matching, with $`0\lt \delta\le1/4`$. One shot supplies one register at each port, so $`T`$ shots use $`mT`$ physical specimens under every access model. The same shot and visibility conventions apply to these three classes.
+A run succeeds only when its classical output is the entire true perfect matching. Require success at least $`1-\delta`$ for every matching, with $`0\lt \delta\le1/4`$. One shot supplies one register at each port, so $`T`$ shots use $`mT`$ physical specimens under every access model. The same shot and visibility conventions apply to each class.
 
 | Measurement class | Allowed quantum processing |
 | --- | --- |
