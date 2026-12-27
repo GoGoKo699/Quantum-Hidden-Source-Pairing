@@ -26,6 +26,7 @@ A run succeeds only when its classical output is the entire true perfect matchin
 | --- | --- |
 | Joint | Arbitrary processing of the registers from all ports and shots. |
 | One-way across a balanced cut | Fix two equally sized sides and a sender before seeing the specimens. Allow arbitrary joint processing of all port streams within each side. Only the sender can transmit classical data across the cut. The recipient returns the matching. Shared classical randomness and local ancillas are allowed. |
+| [Two-way across a balanced cut with resets](feedback.md) | One side may process everything jointly. On the other, each port uses disjoint blocks of at most $`b`$ consecutive shots and clears all quantum memory at each boundary. Only classical information connects separate processors and separate blocks. No preshared entanglement. |
 | Port-local | Arbitrary coherent processing within each port's full time sequence, local ancillas, and classical communication among ports. Classical messages can go both ways. No inter-port quantum channel or supplied shared entanglement. |
 | Specimen-separable | POVM effects separable over all individual port-shot registers. This includes adaptive destructive individual-specimen measurements and can be broader than their physical implementation. |
 
@@ -47,4 +48,5 @@ For the first row, the symmetric subspace has dimension $`d(d+1)/2`$ and contain
 - [Receiver and implementation costs](receiver.md) explains how to examine overlapping possible links with one buffered batch.
 - [Shot lower bounds](bounds.md) proves the joint and separable scaling and the stronger fixed-visibility port-local converse.
 - [One-way recovery](one-way.md) proves the sharp visibility-dependent law across a balanced cut with quantum storage within each side.
+- [Feedback and bounded blocks](feedback.md) gives the sharp shot order for fixed block length and explains when collision records suffice to simulate the measurement at a fixed wiring.
 - [Interpretation](interpretation.md) identifies the resource behind the separation and the limits of the model.
