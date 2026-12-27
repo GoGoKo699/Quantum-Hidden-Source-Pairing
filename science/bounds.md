@@ -11,6 +11,7 @@ Let $`L=\log(m/\delta)`$. The lower bounds below combine with the [joint and loc
 | Joint | $`\Omega(\theta^{-2}L)`$ | $`O(\theta^{-2}L)`$ |
 | Specimen-separable effects | $`\Omega(d\theta^{-2}L)`$ | $`O(d\theta^{-2}L)`$ |
 | [One-way classical communication across a balanced cut](one-way.md) | $`\Omega(d\theta^{-2}L)`$ | $`O(d\theta^{-2}L)`$ |
+| [Two-way across a balanced cut with resets](feedback.md), fixed $`b`$ | $`\Omega_b(d\theta^{-2}L)`$ | $`O(d\theta^{-2}L)`$ |
 | Port-local operations and two-way classical communication | $`\Omega(\max\{\theta^{-2},d/\theta\}\,L)`$ | $`O(d\theta^{-2}L)`$ |
 
 At fixed positive visibility the last row is $`\Theta(dL)`$. Its dimension factor holds with arbitrary local temporal quantum memory. For visibility tending to zero, that row leaves a gap between the sufficient and necessary budgets.
@@ -119,4 +120,4 @@ T\ge
 =\Omega\!\left(\frac{d}{\theta}\log(m/\delta)\right).
 ```
 
-The scaling uses $`\epsilon\le1/3`$, $`\delta\le1/4`$, and $`K\ge m/6`$ for the allowed even values of $`m`$. Combining with the unrestricted joint lower bound yields the necessary budget in the port-local row. At fixed positive visibility the common-basis receiver matches this order. The weak-visibility gap remains for interactive port-local processing. The [one-way converse](one-way.md) shows that coherent processing across shots, with even joint quantum processing on each side of the hard cut, cannot improve the shot order without classical communication in both directions across that cut.
+The scaling uses $`\epsilon\le1/3`$, $`\delta\le1/4`$, and $`K\ge m/6`$ for the allowed even values of $`m`$. Combining with the unrestricted joint lower bound yields the necessary budget in the port-local row. At fixed positive visibility the common-basis receiver matches this order. The weak-visibility gap remains for interactive port-local processing with unbounded temporal memory. The [bounded-block theorem](feedback.md) shows that any improvement in order would require coherent processing across growing blocks on both sides of every balanced cut. The [one-way converse](one-way.md) shows that coherent processing across shots, with even joint quantum processing on each side of the hard cut, cannot improve the shot order without classical communication in both directions across that cut.

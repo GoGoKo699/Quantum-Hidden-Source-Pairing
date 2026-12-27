@@ -10,7 +10,11 @@ The full port-local lower bound allows temporal processing of every specimen rec
 
 With one-way communication across a fixed balanced cut, the same dimension penalty persists at every visibility even if each side jointly processes all of its port streams. The first side's record has the same law for every cross-cut matching. The other side sees the first POVM effect through a product depolarizing channel. Its divergence from the maximally mixed reference is at most the divergence attained by common-basis collisions, in either direction. This bounds the information available for recovering the matching and the evidence required to make an error rare. [One-way proof](one-way.md)
 
-Independent common-basis collisions still attain the upper bound for two-way port-local processing. The optimum dependence on weak visibility in that model remains open. Measurements that are positive under partial transpose across a cut include all local protocols across that cut and can be more permissive than actual local protocols.
+With two-way messages, the [bounded-block theorem](feedback.md) retains the sharp dimension penalty at every visibility if the coherent blocks on one side have bounded length. A reset must cut all quantum connections to the next block. Reusing even a single qubit coherently for the whole stream need not meet this condition.
+
+There is a distinction between simulating a record and matching a shot count. On a fixed true link, grouping successive shots in pairs at one end and offsetting the grouping by one shot at the other gives a path. Every such measurement record can be simulated from independent collision bits at that wiring. Aligning the two groupings gives parallel edges, and a pair of local Bell projections can defeat the simulation. Both arrangements allow the same optimal shot order when used across ports.
+
+Independent common-basis collisions attain the upper bound for unrestricted two-way port-local processing. The optimum dependence on weak visibility in that model remains open. Measurements that are positive under partial transpose across a cut include all local protocols across that cut and can be more permissive than actual local protocols.
 
 ## Receiver choices
 

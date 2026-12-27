@@ -116,3 +116,5 @@ For high confidence, take two cross-cut matchings that differ only on four ports
 The reverse Bernoulli divergence is also $`O(\theta^2/d)`$ using $`q_1\ge 1/d`$ and $`1-q_1\ge1/3`$. This yields $`T=\Omega(d\,\theta^{-2}\log(1/\delta))`$ for $`\delta\le1/16`$. The fixed-confidence bound covers $`1/16\lt\delta\le1/4`$. Taking the larger of the two lower bounds gives their sum to within a constant factor.
 
 The [full port-local model](bounds.md#temporal-memory-within-every-port) allows messages in both directions while each port processes its own stream. The one-way theorem allows joint quantum processing on either side of the fixed cut and constrains the direction of classical communication across it. A port-local protocol that improves the weak-visibility scaling must send messages in both directions across the hard cut.
+
+With messages in both directions the first side's operations can depend on the second side's observations. The [feedback theorem](feedback.md) instead factors the effects of complete records over coherent blocks. It recovers the same shot order when the block lengths are bounded on one side.

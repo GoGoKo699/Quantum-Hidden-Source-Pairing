@@ -8,7 +8,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 | [M08](#m08-effects-and-state-updates)–[M12](#m12-the-complete-recovery-problem) | Measurement, local processing restrictions, and whole-wiring recovery |
 | [M13](#m13-two-outcomes-of-an-exchange-test)–[M19](#m19-shot-costs-and-circuit-costs) | Exchange and collision statistics, coherent reuse of shots, and circuit costs |
 | [M20](#m20-a-global-reference-for-information)–[M25](#m25-exact-recovery-with-separable-effects) | Information lower bounds for unrestricted and specimen-separable receivers |
-| [M26](#m26-a-common-cut-for-hidden-quartet-bits)–[M30](#m30-the-full-source-to-receiver-argument) | The two-way port-local converse, the one-way shot law, and the full comparison |
+| [M26](#m26-a-common-cut-for-hidden-quartet-bits)–[M30](#m30-the-full-source-to-receiver-argument) | The port-local converse, one-way communication and two-way feedback with memory resets |
 
 ## Phase I · Background and preliminaries
 
@@ -112,7 +112,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Central question.** Where is a joint operation permitted?
 
-**Understanding target.** Distinguish unrestricted processing, effects separable over individual specimens, and port-local processing with quantum memory and two-way classical communication. For one-way access across a balanced cut, specify both the added joint processing within each side and the restriction on messages.
+**Understanding target.** Distinguish unrestricted processing, effects separable over individual specimens, and port-local processing with quantum memory and two-way classical communication. For one-way access across a balanced cut, specify both the added joint processing within each side and the restriction on messages. For two-way feedback, locate each mandatory reset and identify what information crosses it.
 
 **Prerequisites.** [M06](#m06-a-shot-and-its-repetitions), [M08](#m08-effects-and-state-updates).
 
@@ -286,9 +286,9 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Prerequisites.** [M08](#m08-effects-and-state-updates), [M09](#m09-receiver-access-classes), [M14](#m14-the-common-basis-comparison), [M20](#m20-a-global-reference-for-information).
 
-**Conceptual connection.** This likelihood representation lets the converse cover more than the fixed-basis receiver.
+**Conceptual connection.** In a block measurement, draw a vertex for every coherent block and an edge for each matched pair in each shot. Check that a single edge passing a positive matrix $`X`$ to its neighbor contributes $`X`$ or $`\mathrm{Tr}(X)I-X`$. This gives the corresponding collision weights on a forest.
 
-**Canonical sources.** [Shot lower bounds](../science/bounds.md) · [Watrous bridge](WATROUS_BRIDGE.md).
+**Canonical sources.** [Shot lower bounds](../science/bounds.md) · [Forest simulation](../science/feedback.md#exact-simulation-on-a-forest) · [Watrous bridge](WATROUS_BRIDGE.md).
 
 ### M24 The chord bound for separable readout
 
@@ -298,7 +298,7 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 **Prerequisites.** [M11](#m11-statistical-distinguishability), [M23](#m23-product-effects-and-likelihood-ratios).
 
-**Conceptual connection.** Common-basis effects attain the endpoint overlap values used by the bound, revealing the role of rare coincidences.
+**Conceptual connection.** Common-basis effects attain the endpoint overlap values. Compare this with the [two-shot Bell event](TUTORIAL.md#two-shots-with-feedback), where a negative coefficient rules out a universal simulation of the record from collision bits.
 
 **Canonical sources.** [Shot lower bounds](../science/bounds.md).
 
@@ -352,21 +352,21 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 ### M29 Scope of the weak visibility bounds
 
-**Central question.** Why can coherent processing on either side of a cut leave the one-way shot order unchanged?
+**Central question.** How do message direction and quantum resets affect the shot cost at weak visibility?
 
-**Understanding target.** Normalize the first POVM effect and derive the tensor-product depolarizing output on the second side. Match the forward and reverse relative entropies to the collision law. Identify the role of each direction in the unknown-matching proof.
+**Understanding target.** Normalize the first POVM effect and derive the tensor-product depolarizing output on the second side. Match the forward and reverse relative entropies to the collision law. For two-way messages, color the links by shot number modulo $`b`$. Explain why each color is a forest even when resets are adaptive. Use the two likelihood moment estimates to bound divergence in each direction.
 
 **Prerequisites.** [M19](#m19-shot-costs-and-circuit-costs), [M25](#m25-exact-recovery-with-separable-effects), [M28](#m28-unrevealed-wiring-bits).
 
-**Conceptual connection.** The sharp one-way law applies throughout the visibility range. The two-way port-local law is sharp at fixed positive visibility and its weak-visibility dependence remains open.
+**Conceptual connection.** Only one forest changes at each step, while the inactive pairs supply separable states. The sharp one-way order survives two-way messaging when one side resets after bounded blocks. The general case with unrestricted temporal storage at all ports remains open at weak visibility.
 
-**Canonical sources.** [One-way proof](../science/one-way.md) · [Interpretation](../science/interpretation.md) · [Shot lower bounds](../science/bounds.md).
+**Canonical sources.** [One-way proof](../science/one-way.md) · [Feedback proof](../science/feedback.md) · [Interpretation](../science/interpretation.md) · [Shot lower bounds](../science/bounds.md).
 
 ### M30 The full source to receiver argument
 
 **Central question.** Why does this experiment give a quantum shot advantage with separable data?
 
-**Understanding target.** Reconstruct the chain from shared draws to exchange statistics, coherent reuse, and the local converse. State exactly what is learned and which purchased resources yield the advantage.
+**Understanding target.** Reconstruct the chain from shared draws to exchange statistics, coherent reuse, and the local converse. At four ports and visibility $`1/\sqrt d`$, compare the orders $`d`$ and $`d^2`$ at fixed confidence. Explain why the weaker lower bound of order $`d^{3/2}`$ for unrestricted port-local memory does not establish the optimum.
 
 **Prerequisites.** [M12](#m12-the-complete-recovery-problem), [M19](#m19-shot-costs-and-circuit-costs), [M21](#m21-the-cost-of-selecting-a-matching), [M22](#m22-the-cost-of-high-confidence), [M25](#m25-exact-recovery-with-separable-effects), [M28](#m28-unrevealed-wiring-bits), [M29](#m29-scope-of-the-weak-visibility-bounds).
 

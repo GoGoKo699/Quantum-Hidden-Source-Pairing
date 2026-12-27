@@ -45,4 +45,19 @@ For known $`0\lt \theta\le1`$ and failure allowance $`0\lt \delta\le1/4`$, the j
 
 For the one-way example, put ports 1 and 3 on the sending side, with ports 2 and 4 on the receiving side. Both $`12,34`$ and $`14,23`$ are possible matchings. Either way the first side sees maximally mixed registers. A basis outcome zero on port 1 gives its true partner the one-qubit state $`(1-\alpha)I/2+\alpha|0\rangle\langle0|`$, with $`\alpha=\theta/3`$. At $`\theta=1/2`$ the partner's probability of also reading zero is $`7/12`$. A false partner reads zero with probability $`1/2`$. The [one-way proof](../science/one-way.md) starts with the same conditional channel for a joint sender measurement across all registers and bounds how much evidence its output can give.
 
+## Two shots with feedback
+
+Keep ports 1 and 3 on one side. Now allow both sides to send classical messages. Let ports 2 and 4 store everything, but require each of ports 1 and 3 to reset after two consecutive shots. The [feedback theorem](../science/feedback.md) gives the same order of shots as with one-way messages. Does the receiver therefore see exactly the same evidence as a record of common-basis collisions?
+
+Consider just the true link $`12`$ in two shots. Let port 1 measure its two time registers in a Bell basis. Port 2 makes the same measurement locally. Take the event that both obtained $`(|00\rangle+|11\rangle)/\sqrt2`$. Under independent draws it has probability $`1/16`$. Swapping the two ports in just one shot gives expectation $`1/2`$ in the product of these Bell vectors. Swapping both shots leaves the vectors unchanged.
+
+Put $`x=\theta/3`$. The visibility-dependent probability divided by $`1/16`$ is consequently
+
+```math
+(1-x)^2-(1-x)(1+x)+(1+x)^2
+=1+3x^2 .
+```
+
+The middle coefficient is negative. Any fixed randomized rule acting on the two collision bits would give a nonnegative coefficient there, since the two records with one collision have likelihood ratio $`(1-x)(1+x)`$. The three polynomials are independent, so the rule cannot work for the whole visibility range. This example gives the [shortest cycle](../science/feedback.md#why-a-cycle-changes-the-simulation). To bound the shot cost, switch on visibility in odd shots first and even shots second. At each step every reset block on the restricted side touches at most one changing edge.
+
 The advantage is in the number of supplied snapshots. The joint implementation needs coherent storage and exchanges between ports. The [Watrous bridge](WATROUS_BRIDGE.md) prepares the mathematical tools and the [milestone map](MILESTONES.md) follows the proof and the access comparison in detail.
