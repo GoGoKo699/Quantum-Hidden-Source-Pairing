@@ -16,3 +16,8 @@ This repository studies finite-shot exact recovery of a fixed but unknown matchi
 - learning/MILESTONES.md: 30 project-specific learning milestones.
 
 Essential scope: the exponential factor is in specimen and shot complexity at matched visibility and fixed failure target. The one-way model permits coherent joint processing within each side of a balanced cut and gives the full weak-visibility dependence. With feedback, clearing all quantum memory after a bounded number of consecutive shots at each port on one side retains that order even with unlimited storage on the other. The two-way port-local model allows coherent storage across time at each port and retains a gap in the weak-visibility exponent. The joint receiver's buffering and gate costs are charged separately.
+
+## Hidden port bases cost a quadratic factor
+
+- [Model and proof](science/extension.md) — At four ports and fixed confidence, arbitrary unknown persistent port bases raise the optimal joint shot cost from Θ(θ⁻²) to Θ(d²/θ²).
+- [Finite check](verification/check_extension.py)

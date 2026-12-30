@@ -373,3 +373,9 @@ The first 12 milestones build the problem from a single register to an exact wir
 **Conceptual connection.** The output is recurrent source wiring. The comparison joins a concrete receiver and measurements on the same physical input model.
 
 **Canonical sources.** [Scientific model](../science/model.md) · [Interpretation](../science/interpretation.md) · [Worked example](TUTORIAL.md) · [Verification](../verification/README.md).
+
+## Apply the final milestone
+
+Form the average of the three swaps across three shots, calculate its second moment via the two oriented three-cycles and explain why fresh independent port rotations erase the signal.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

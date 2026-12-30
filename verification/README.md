@@ -30,3 +30,7 @@ For Bell projections around cycles the script independently fits the collision p
 | 3 | $`-4/3`$ | $`-8/27`$ | $`-4/81`$ |
 
 For a complete two-edge cyclic measurement the script also checks the forward and reverse moment inequalities at exponent two and the resulting relative entropy bounds at three visibilities up to $`1/2`$. The probabilities, polynomial coefficients and moment comparisons are exact. The logarithmic comparisons use floating-point arithmetic. The proof gives the uniform guarantee for arbitrary block lengths and dimensions.
+
+## [Hidden port bases cost a quadratic factor](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
