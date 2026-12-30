@@ -16,6 +16,10 @@ The table gives the number of shots for even $`m\ge4`$ ports of dimension $`d\ge
 
 The joint receiver buffers complete shots, tests each candidate link with a reversible threshold of SWAP signs, and reads only the threshold bit for that link. For fixed visibility this joint measurement saves a factor exponential in the number of qubits per port in shots and emitted specimens. Wall-clock costs depend on the available memory, gates and routing.
 
+## Unknown but fixed port bases
+
+With four ports and success probability 3/4, independent unknown basis rotations at the ports raise the joint shot cost to **Θ(d²/θ²)**. Each rotation persists across shots. Compare [the purity measurement and the converse](science/extension.md), then run the [three-copy check](verification/check_extension.py) with NumPy. The aligned table above assumes a common basis.
+
 ## Read the result
 
 | Question | Where to start |
