@@ -44,6 +44,12 @@ python3 verification/check_feedback.py
 
 [Verification notes](verification/README.md) describe the checks and their scope.
 
+## Certifying uncalibrated Bell wiring
+
+With fixed unknown port rotations and zero tolerance for wrong wirings, optimal acceptance is the probability of no repeated spin and multiplicity label. For two pairs and two shots it is 3/8.
+
+[Derivation](science/fixed-frame-wiring.md) · [Bell-Wiring-Reliability](https://github.com/GoGoKo699/Bell-Wiring-Reliability)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

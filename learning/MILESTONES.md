@@ -364,6 +364,8 @@ The first 12 milestones build the problem from a single register to an exact wir
 
 ### M30 The full source to receiver argument
 
+**Application.** Separate the spin action of the port rotations from the untouched multiplicity spaces. Derive the two-shot label probabilities. [Check the argument](../science/fixed-frame-wiring.md).
+
 **Central question.** Why does this experiment give a quantum shot advantage with separable data?
 
 **Understanding target.** Reconstruct the chain from shared draws to exchange statistics, coherent reuse, and the local converse. At four ports and visibility $`1/\sqrt d`$, compare the orders $`d`$ and $`d^2`$ at fixed confidence. Explain why the weaker lower bound of order $`d^{3/2}`$ for unrestricted port-local memory does not establish the optimum.
