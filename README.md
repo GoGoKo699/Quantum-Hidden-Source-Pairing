@@ -50,6 +50,12 @@ With fixed unknown port rotations and zero tolerance for wrong wirings, optimal 
 
 [Derivation](science/fixed-frame-wiring.md) · [Bell-Wiring-Reliability](https://github.com/GoGoKo699/Bell-Wiring-Reliability)
 
+## How long must hidden port frames persist?
+
+For four ports with fresh unknown rotations every b shots, b≥2, recovery costs order max(d²/θ²,d⁴/((b−1)θ⁴)) shots and single-shot refresh makes recovery impossible.
+
+[Derivation](science/changing-bases.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_changing_bases.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

@@ -34,3 +34,7 @@ For a complete two-edge cyclic measurement the script also checks the forward an
 ## [Hidden port bases cost a quadratic factor](../science/extension.md)
 
 Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
+
+## How long must hidden port frames persist?
+
+From the project root run `python3 verification/check_changing_bases.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/changing-bases.md) explains the finite example and its limits.
