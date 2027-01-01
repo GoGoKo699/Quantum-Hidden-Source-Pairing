@@ -21,3 +21,6 @@ Essential scope: the exponential factor is in specimen and shot complexity at ma
 
 - [Model and proof](science/extension.md) — At four ports and fixed confidence, arbitrary unknown persistent port bases raise the optimal joint shot cost from Θ(θ⁻²) to Θ(d²/θ²).
 - [Finite check](verification/check_extension.py)
+
+How long must hidden port frames persist?
+For four ports with fresh unknown rotations every b shots, b≥2, recovery costs order max(d²/θ²,d⁴/((b−1)θ⁴)) shots and single-shot refresh makes recovery impossible. See science/changing-bases.md for the assumptions and proof, learning/README.md for the intuition and verification/check_changing_bases.py for the finite check.
